@@ -1,1 +1,1 @@
-This is the document involving the development of an application for hiring electric scooters in the City Centre
+This is the wiki document involving the development of an application for hiring electric scooters in the City Centre
