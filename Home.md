@@ -1,1 +1,1 @@
-## [Introduction](https://github.com/mengxin114/scooter-hiring/wiki/Introduction)
+This is the document involving the development of an application for hiring electric scooters in the City Centre
