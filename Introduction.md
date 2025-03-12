@@ -8,6 +8,7 @@ The user can:
 * Access some statistics about their bookings, durations, costs. 
 * Extend a booking for a longer duration if it is a fixed period.
 * Track user logged issues/faults
+
 The manager of the system can:
 * Produce estimates of revenue based on the registered customers
 * Review data relating to all registered customers
