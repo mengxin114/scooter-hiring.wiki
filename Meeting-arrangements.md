@@ -4,7 +4,7 @@
 * ### Location
   X30544
 * ### Meeting attendance
-
+  All members attended the meeting.
 * ### Meeting minutes
   Project introduction and Team formation
   1. Review the project brief and clarify any ambiguities.
