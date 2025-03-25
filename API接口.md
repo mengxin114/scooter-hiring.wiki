@@ -367,7 +367,7 @@
   "createdAt": "2025-03-25T15:22:41.822Z",
   "updatedAt": "2025-03-25T15:22:41.822Z"
 }
-# 3.payment-con api
+# 3.payment api
 
 ## get payment by id  
 <span>接口地址</span>  
@@ -490,4 +490,70 @@
   "transactionId": "string",
   "createdAt": "2025-03-25T15:27:55.658Z",
   "updatedAt": "2025-03-25T15:27:55.658Z"
+}
+## create payment  
+<span>接口地址</span>  
+/api/payments  
+| 返回格式 | 请求方式 |
+| ---  | --- |
+| Json  | Post |
+
+<span>请求参数说明</span>  
+| 参数 | 类型 | 必填 |说明|
+| --- | --- | --- | --- |
+| orderId | Integer | Yes | 订单ID |
+| paymentMethod | String | Yes | 支付方式（如 credit_card, wechat, alipay） |
+
+<span>返回参数说明</span>  
+| 参数 | 类型 | 说明 |
+| --- | --- | --- |
+| id | Integer | 支付ID |
+| orderId | Integer | 订单ID |
+| amount | Float | 支付金额 |
+| paymentMethod | String | 支付方式 |
+| status | String | 状态（如 PENDING） |
+| transactionId | String | 交易号 |
+| createdAt | String | 创建时间 |
+| updatedAt | String | 更新时间 |
+
+返回示例  
+{
+  "id": 0,
+  "orderId": 0,
+  "amount": 0,
+  "paymentMethod": "string",
+  "status": "PENDING",
+  "transactionId": "string",
+  "createdAt": "2025-03-25T15:28:09.473Z",
+  "updatedAt": "2025-03-25T15:28:09.473Z"
+}
+
+---
+
+## update payment status  
+<span>接口地址</span>  
+/api/payments/{id}/status  
+| 返回格式 | 请求方式 |
+| ---  | --- |
+| Json  | Put |
+
+<span>请求参数说明</span>  
+| 参数 | 类型 | 必填 |说明|
+| --- | --- | --- | --- |
+| id | Integer | Yes | 支付ID |
+| status | String | Yes | 状态（如 PENDING、COMPLETED、FAILED） |
+
+<span>返回参数说明</span>  
+同“create payment”
+
+返回示例  
+{
+  "id": 0,
+  "orderId": 0,
+  "amount": 0,
+  "paymentMethod": "string",
+  "status": "PENDING",
+  "transactionId": "string",
+  "createdAt": "2025-03-25T15:28:33.539Z",
+  "updatedAt": "2025-03-25T15:28:33.539Z"
 }
