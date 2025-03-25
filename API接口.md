@@ -212,3 +212,124 @@
   "code": 200,
   "msg": "OK"
 }
+## update scooter  
+<span>接口地址</span>  
+/api/scooters/{id}  
+| 返回格式 | 请求方式 |
+| ---  | --- |
+| Json  | Put |
+
+<span>请求参数说明</span>  
+| 参数 | 类型 | 必填 |说明|
+| --- | --- | --- | --- |
+| id | Integer | Yes | 滑板车ID |
+
+<span>请求体说明</span>  
+| 字段 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| model | String | Yes | 滑板车型号 |
+| status | String | Yes | 状态（如 AVAILABLE） |
+| pricePerHour | Float | Yes | 每小时价格 |
+| batteryLevel | Integer | Yes | 电量百分比 |
+| latitude | Float | Yes | 纬度 |
+| longitude | Float | Yes | 经度 |
+| createdAt | String | Yes | 创建时间 |
+| updatedAt | String | Yes | 更新时间 |
+
+返回示例  
+{
+  "id": 0,
+  "model": "string",
+  "status": "AVAILABLE",
+  "pricePerHour": 0,
+  "batteryLevel": 0,
+  "latitude": 0,
+  "longitude": 0,
+  "createdAt": "2025-03-25T15:16:57.934Z",
+  "updatedAt": "2025-03-25T15:16:57.934Z"
+}
+
+---
+
+## update scooter status  
+<span>接口地址</span>  
+/api/scooters/{id}/status  
+| 返回格式 | 请求方式 |
+| ---  | --- |
+| Json  | Put |
+
+<span>请求参数说明</span>  
+| 参数 | 类型 | 必填 |说明|
+| --- | --- | --- | --- |
+| id | Integer | Yes | 滑板车ID |
+| status | String | Yes | 新状态（如 AVAILABLE、IN_USE、UNAVAILABLE） |
+
+返回示例  
+{
+  "id": 0,
+  "model": "string",
+  "status": "AVAILABLE",
+  "pricePerHour": 0,
+  "batteryLevel": 0,
+  "latitude": 0,
+  "longitude": 0,
+  "createdAt": "2025-03-25T15:17:13.273Z",
+  "updatedAt": "2025-03-25T15:17:13.273Z"
+}
+
+---
+
+## update scooter location  
+<span>接口地址</span>  
+/api/scooters/{id}/location  
+| 返回格式 | 请求方式 |
+| ---  | --- |
+| Json  | Put |
+
+<span>请求参数说明</span>  
+| 参数 | 类型 | 必填 |说明|
+| --- | --- | --- | --- |
+| id | Integer | Yes | 滑板车ID |
+| latitude | Float | Yes | 新纬度 |
+| longitude | Float | Yes | 新经度 |
+
+返回示例  
+{
+  "id": 0,
+  "model": "string",
+  "status": "AVAILABLE",
+  "pricePerHour": 0,
+  "batteryLevel": 0,
+  "latitude": 0,
+  "longitude": 0,
+  "createdAt": "2025-03-25T15:17:28.863Z",
+  "updatedAt": "2025-03-25T15:17:28.863Z"
+}
+
+---
+
+## update scooter battery  
+<span>接口地址</span>  
+/api/scooters/{id}/battery  
+| 返回格式 | 请求方式 |
+| ---  | --- |
+| Json  | Put |
+
+<span>请求参数说明</span>  
+| 参数 | 类型 | 必填 |说明|
+| --- | --- | --- | --- |
+| id | Integer | Yes | 滑板车ID |
+| batteryLevel | Integer | Yes | 电量百分比（0-100） |
+
+返回示例  
+{
+  "id": 0,
+  "model": "string",
+  "status": "AVAILABLE",
+  "pricePerHour": 0,
+  "batteryLevel": 0,
+  "latitude": 0,
+  "longitude": 0,
+  "createdAt": "2025-03-25T15:17:56.264Z",
+  "updatedAt": "2025-03-25T15:17:56.264Z"
+}
