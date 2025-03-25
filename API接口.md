@@ -77,3 +77,138 @@
   "msg": "success",
   "data": null
 }
+# 2.scooter api
+
+## get all scooters  
+<span>接口地址</span>  
+/api/scooters  
+| 返回格式 | 请求方式 |
+| ---  | --- |
+| Json  | Get |
+
+<span>请求参数说明</span>  
+无  
+
+<span>返回参数说明</span>  
+| 参数 | 类型 | 说明 |
+| --- | --- | --- |
+| id | Integer | 滑板车ID |
+| model | String | 车型 |
+| status | String | 状态（如 AVAILABLE） |
+| pricePerHour | Float | 每小时价格 |
+| batteryLevel | Integer | 电量百分比 |
+| latitude | Float | 纬度 |
+| longitude | Float | 经度 |
+| createdAt | String | 创建时间 |
+| updatedAt | String | 更新时间 |
+
+返回示例  
+[
+  {
+    "id": 0,
+    "model": "string",
+    "status": "AVAILABLE",
+    "pricePerHour": 0,
+    "batteryLevel": 0,
+    "latitude": 0,
+    "longitude": 0,
+    "createdAt": "2025-03-25T14:01:59.416Z",
+    "updatedAt": "2025-03-25T14:01:59.416Z"
+  }
+]
+
+---
+
+## get available scooters  
+<span>接口地址</span>  
+/api/scooters/available  
+| 返回格式 | 请求方式 |
+| ---  | --- |
+| Json  | Get |
+
+<span>请求参数说明</span>  
+无  
+
+<span>返回参数说明</span>  
+同“get all scooters”
+
+返回示例  
+[
+  {
+    "id": 0,
+    "model": "string",
+    "status": "AVAILABLE",
+    "pricePerHour": 0,
+    "batteryLevel": 0,
+    "latitude": 0,
+    "longitude": 0,
+    "createdAt": "2025-03-25T14:02:12.415Z",
+    "updatedAt": "2025-03-25T14:02:12.415Z"
+  }
+]
+
+---
+
+## get scooter details  
+<span>接口地址</span>  
+/api/scooters/{id}  
+| 返回格式 | 请求方式 |
+| ---  | --- |
+| Json  | Get |
+
+<span>请求参数说明</span>  
+| 参数 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| id | Integer | Yes | 滑板车ID |
+
+<span>返回参数说明</span>  
+| 参数 | 类型 | 说明 |
+| --- | --- | --- |
+| id | Integer | 滑板车ID |
+| model | String | 车型 |
+| status | String | 状态 |
+| pricePerHour | Float | 每小时价格 |
+| batteryLevel | Integer | 电量百分比 |
+| latitude | Float | 纬度 |
+| longitude | Float | 经度 |
+| createdAt | String | 创建时间 |
+| updatedAt | String | 更新时间 |
+
+返回示例  
+{
+  "id": 0,
+  "model": "string",
+  "status": "AVAILABLE",
+  "pricePerHour": 0,
+  "batteryLevel": 0,
+  "latitude": 0,
+  "longitude": 0,
+  "createdAt": "2025-03-25T14:01:43.593Z",
+  "updatedAt": "2025-03-25T14:01:43.593Z"
+}
+
+---
+
+## delete scooter  
+<span>接口地址</span>  
+/api/scooters/{id}  
+| 返回格式 | 请求方式 |
+| ---  | --- |
+| Json  | Delete |
+
+<span>请求参数说明</span>  
+| 参数 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| id | Integer | Yes | 滑板车ID |
+
+<span>返回参数说明</span>  
+| 参数 | 类型 | 说明 |
+| --- | --- | --- |
+| code | Integer | 状态码 |
+| msg | String | 消息 |
+
+返回示例  
+{
+  "code": 200,
+  "msg": "OK"
+}
